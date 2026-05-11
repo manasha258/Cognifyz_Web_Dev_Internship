@@ -1,0 +1,180 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Outfit', sans-serif;
+    background-color: #0f172a;
+    color: #ffffff;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    padding: 60px 40px; /* Increased top/bottom padding */
+}
+
+.bg-blobs {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    top: 0;
+    left: 0;
+}
+
+.blob1 {
+    position: absolute;
+    top: -10%;
+    left: -5%;
+    width: 600px;
+    height: 600px;
+    background: #3b82f6;
+    filter: blur(150px);
+    opacity: 0.15;
+    border-radius: 50%;
+}
+
+.blob2 {
+    position: absolute;
+    bottom: -10%;
+    right: -5%;
+    width: 600px;
+    height: 600px;
+    background: #8b5cf6;
+    filter: blur(150px);
+    opacity: 0.15;
+    border-radius: 50%;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 60px; /* More space below header */
+}
+
+header h1 {
+    font-size: 3rem;
+    letter-spacing: 2px; /* Space between title letters */
+}
+
+header h1 span {
+    color: #3b82f6;
+}
+
+header p {
+    margin-top: 15px;
+    color: #94a3b8;
+    letter-spacing: 1px;
+}
+
+.main-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px; /* More space between the two cards */
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.glass-card {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 50px 40px; /* Added lots of internal padding */
+    border-radius: 30px;
+    text-align: center;
+    transition: 0.4s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.glass-card:hover {
+    border-color: rgba(59, 130, 246, 0.5);
+    background: rgba(255, 255, 255, 0.06);
+    transform: translateY(-10px);
+}
+
+.glass-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+}
+
+.glass-card p {
+    font-size: 1rem;
+    line-height: 1.8; /* More space between lines of text */
+    color: #cbd5e1;
+    margin-bottom: 30px;
+    padding: 0 10px; /* Space from left and right edges */
+}
+
+.input-group {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+input {
+    width: 90px;
+    padding: 15px;
+    background: rgba(0, 0, 0, 0.5);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 15px;
+    color: white;
+    text-align: center;
+    outline: none;
+    font-size: 1.2rem;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #3b82f6;
+    background: rgba(0, 0, 0, 0.7);
+}
+
+.main-btn {
+    width: auto;
+    min-width: 220px; /* Ensures button isn't too small */
+    margin: 0 auto;
+    padding: 18px 30px;
+    background: #3b82f6;
+    color: white;
+    border: none;
+    border-radius: 15px;
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.3s;
+    letter-spacing: 1.5px; /* Added space between button letters */
+    text-transform: uppercase; /* Makes it look more professional */
+}
+
+.main-btn:hover {
+    background: #2563eb;
+    box-shadow: 0 10px 25px rgba(59, 130, 246, 0.5);
+    letter-spacing: 2px; /* Animates letters spreading out on hover */
+}
+
+.result-box {
+    margin-top: 30px;
+    padding: 25px;
+    background: rgba(59, 130, 246, 0.1);
+    border-radius: 20px;
+    border: 1px solid rgba(59, 130, 246, 0.2);
+}
+
+#result {
+    color: #60a5fa;
+    font-size: 1.6rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+@media (max-width: 1000px) {
+    .main-grid {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 2 - Interactive Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="bg-blobs">
+        <div class="blob1"></div>
+        <div class="blob2"></div>
+    </div>
+
+    <header>
+        <h1>Interactive <span>Lab</span></h1>
+        <p>Advanced JavaScript Logic & UI Layout</p>
+    </header>
+
+    <div class="main-grid">
+        
+        <div class="glass-card">
+            <h3>Magic Color Changer</h3>
+            <p>This module uses JavaScript to generate random HEX codes and apply them to the button background dynamically.</p>
+            <div class="spacer"></div>
+            <button id="colorBtn" class="main-btn">Change Appearance</button>
+        </div>
+
+        <div class="glass-card">
+            <h3>Instant Calculator</h3>
+            <p>A functional addition engine that processes user input and returns real-time mathematical results.</p>
+            <div class="input-group">
+                <input type="number" id="num1" placeholder="0">
+                <span>+</span>
+                <input type="number" id="num2" placeholder="0">
+            </div>
+            <button id="addBtn" class="main-btn">Sum Values</button>
+            <div class="result-box">
+                <h4 id="result">Result: 0</h4>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

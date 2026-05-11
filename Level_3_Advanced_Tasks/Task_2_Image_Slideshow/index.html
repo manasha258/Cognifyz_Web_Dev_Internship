@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manasha K | Advanced Media Lab</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="main-frame">
+        <header class="gallery-header">
+            <h1>MEDIA <span>GALLERY</span></h1>
+            <p>Click any project image to launch the full-screen interactive slideshow.</p>
+        </header>
+
+        <section class="gallery-grid">
+            <div class="img-box"><img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=800" alt="OMNI SENTINEL" onclick="openLightbox(0)"></div>
+            <div class="img-box"><img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=800" alt="NIDAN-LIVE" onclick="openLightbox(1)"></div>
+            <div class="img-box"><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=800" alt="SDLC Agent" onclick="openLightbox(2)"></div>
+            <div class="img-box"><img src="https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?w=800" alt="Vision API" onclick="openLightbox(3)"></div>
+        </section>
+
+        <section class="stack-footer">
+            <div class="stack-content">
+                <h3>Technical <span>Expertise</span></h3>
+                <div class="chips">
+                    <span>Agentic RAG</span>
+                    <span>YOLOv8</span>
+                    <span>LangGraph</span>
+                    <span>FastAPI</span>
+                    <span>n8n Automation</span>
+                    <span>Computer Vision</span>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Manasha K | CSE Final Year | Professional Portfolio</p>
+            </div>
+        </section>
+    </div>
+
+    <div id="lightbox" class="modal">
+        <span class="close" onclick="closeLightbox()">&times;</span>
+        <div class="modal-content">
+            <img id="modal-img" src="">
+            <div class="nav-btns">
+                <button class="prev" onclick="changeSlide(-1)">&#10094;</button>
+                <button class="next" onclick="changeSlide(1)">&#10095;</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
